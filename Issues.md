@@ -32,7 +32,7 @@ Issues relating to the 4.1 release will also be added to the [4.1 project board]
 
 ## Updates and feedback
 
-The project board and settings may be adjusted as we go along to make the workflow as smooth and helpful as possible.  If you have suggestions or feedback, please submit as issue or send us an email at niem-comments@lists.gatech.edu.
+The project board and settings may be adjusted as we go along to make the workflow as smooth and helpful as possible.  If you have suggestions or feedback, please submit here as a new issue or send us an email at niem-comments@lists.gatech.edu.
 
 ## More info
 
