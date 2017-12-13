@@ -28,6 +28,7 @@ This schedule is subject to change.
 - Agriculture crop code updates
 - Biometrics updates
 - Emergency Management updates
+- Human Services updates
 - Justice code table updates
 - MilOps updates
 - Surface Transportation updates
