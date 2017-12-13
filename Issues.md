@@ -1,3 +1,40 @@
-This page is currently under development.
+NIEM is testing out the use of GitHub for tracking content-related issues during the 4.1 release development process.
 
-It will describe what kinds of issues belong here, how to submit them, and how to view their status in regards to the next release.
+These issues have previously been managed on the [NIEM Configuration Control Tool (NCCT)](https://tools.niem.gov/ncct/).
+
+## Kinds of issues to submit
+
+Use this issue tracker for issues relating to the content of a release or issues with one of the release package artifacts.
+
+Issues relating to the architecture of the model should be added to the [NDR repo](https://github.com/NIEM/NIEM-NDR).
+
+## Submitting new issues
+
+- Click on the "Issues" tab ([or click here](https://github.com/NIEM/NIEM-Releases/issues)).
+- Click the green "New Issue" button.
+- Add a title.
+  - It is helpful to include the affected namespace and/or component name when possible.
+- Add the text of the message.
+  - GitHub supports [Markdown](https://guides.github.com/features/mastering-markdown/) styling.  
+- You can preview your message before submitting to ensure it is formatted correctly.
+
+## Viewing issues
+
+You can see the full list of issues in the "Issues" tab.
+
+Issues relating to the 4.1 release will also be added to the [4.1 project board](https://github.com/NIEM/NIEM-Releases/projects/1).  This board provides an easy way to view the status of all the 4.1 issues.
+
+- Potential issues will appear in the first column, "Potential".
+- Issues that have been confirmed but are not yet started will appear in the "To Do" column.
+- Issues that are in progress will appear in the "In Progress" column.
+- Issues that have a finalized solution prepared will appear in the "Solution Ready" column.
+- Issues that have been integrated into the model will appear in the "Done" column.
+
+## Updates and feedback
+
+The project board and settings may be adjusted as we go along to make the workflow as smooth and helpful as possible.  If you have suggestions or feedback, please submit as issue or send us an email at niem-comments@lists.gatech.edu.
+
+## More info
+
+- Issue titles and comments can be edited after submission.  The original text will still be available as history.
+- See [GitHub's Guide to issues](https://guides.github.com/features/issues/) for more features.
