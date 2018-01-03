@@ -25,15 +25,15 @@ This schedule is subject to change.
 
 ## Expected changes
 
-- Agriculture crop code updates
-- Biometrics updates
-- Emergency Management updates
-- Human Services updates
-- Justice code table updates
-- MilOps updates
-- Surface Transportation updates
-- Updates from the International Tiger Team
-- Harmonization and issue resolutions
+- [ ] Agriculture crop code updates
+- [ ] Biometrics updates
+- [ ] Emergency Management updates
+- [ ] Human Services updates
+- [ ] Justice code table updates
+- [x] MilOps updates
+- [ ] Surface Transportation updates
+- [ ] Updates from the International Tiger Team
+- [ ] Harmonization and issue resolutions
 
 ## Content submissions
 
