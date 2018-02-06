@@ -2,7 +2,7 @@ This page provides information about the development of the upcoming NIEM 4.1 mi
 
 ## Current status
 
-Domains are currently preparing content changes in preparation for the alpha release.
+[NIEM 4.1 alpha1 has been released](https://github.com/NIEM/NIEM-Releases/tree/niem-4.1alpha1).
 
 ## Minor releases
 
@@ -26,14 +26,13 @@ This schedule is subject to change.
 ## Expected changes
 
 - [ ] Agriculture crop code updates
-- [ ] Biometrics updates
+- [x] Biometrics updates
 - [ ] Emergency Management updates
-- [ ] Human Services updates
+- [x] Human Services updates
 - [ ] Justice code table updates
 - [x] MilOps updates
 - [ ] Surface Transportation updates
-- [ ] Updates from the International Tiger Team
-- [ ] Harmonization and issue resolutions
+- [x] Harmonization and issue resolutions
 
 ## Content submissions
 
@@ -47,7 +46,7 @@ Instead of just email, schema submitters also have the option of using a GitHub 
 
 ### Spreadsheet submissions
 
-See the [templates folder](templates) in this repo for the change-request spreadsheet and an example spreadsheet.
+Email <niem-comments@lists.gatech.edu> for the latest change request spreadsheet template.
 
 ## Submitting changes and feedback
 
