@@ -2,7 +2,7 @@ This page provides information about the development of the upcoming NIEM 4.1 mi
 
 ## Current status
 
-[NIEM 4.1 alpha1 has been released](https://github.com/NIEM/NIEM-Releases/tree/niem-4.1alpha1).
+[NIEM 4.1 beta has been released](https://github.com/NIEM/NIEM-Releases/tree/niem-4.1beta1).
 
 ## Minor releases
 
@@ -25,13 +25,11 @@ This schedule is subject to change.
 
 ## Expected changes
 
-- [ ] Agriculture crop code updates
 - [x] Biometrics updates
-- [ ] Emergency Management updates
+- [x] Emergency Management updates
 - [x] Human Services updates
-- [ ] Justice code table updates
+- [x] Justice code table updates
 - [x] MilOps updates
-- [ ] Surface Transportation updates
 - [x] Harmonization and issue resolutions
 
 ## Content submissions
@@ -42,7 +40,7 @@ Major changes should be submitted as either NIEM-conformant schema or a speciall
 
 Domains may use the latest draft of their schema in this repo as a starting point for schema-based submissions.  Conformance can be checked online at <https://tools.niem.gov/contesa/>.
 
-Instead of just email, schema submitters also have the option of using a GitHub pull request.
+In addition to email, schema submitters also have the option of using a GitHub pull request.
 
 ### Spreadsheet submissions
 
