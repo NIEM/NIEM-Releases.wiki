@@ -2,7 +2,7 @@ This page provides information about the development of the upcoming NIEM 4.1 mi
 
 ## Current status
 
-[NIEM 4.1 beta has been released](https://github.com/NIEM/NIEM-Releases/tree/niem-4.1beta1).
+[NIEM 4.1 release candidate 1 has been released](https://github.com/NIEM/NIEM-Releases/releases/tag/niem-4.1rc1).
 
 ## Minor releases
 
