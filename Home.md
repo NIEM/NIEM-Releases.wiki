@@ -1,4 +1,10 @@
 
-Please see [[Upcoming Release|upcoming-release]] for more information about the upcoming 4.2 minor release.
+This repository contains the releases of the National Information Exchange Model.  For more information about NIEM, please see [[https://niem.gov]].
 
-Please see [[Issues|Issues]] for more information about contributing and viewing issues relating to NIEM content.
+## Wiki Pages
+
+- [[Upcoming Release|upcoming-release]] - Information about the current release under development.
+
+- [[Issues]] - Information about submitting and viewing issues relating to NIEM content.
+
+- [[Git Tips|git-tips]] - Tips and tricks for using git on the command line with a cloned copy of the NIEM-Releases repo.
