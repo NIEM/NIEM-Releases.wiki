@@ -36,6 +36,8 @@ Additional phases (e.g., Beta 2) may be added as needed during the development p
 - [ ] MilOps updates
 - [ ] Harmonization and issue resolutions
 
+See the [4.2 project board](https://github.com/NIEM/NIEM-Releases/projects/2) for issues relating to the 4.2 release.
+
 ## Content submissions
 
 Major changes should be submitted as either NIEM-conformant schema or a specially-formatted spreadsheet. Minor changes can be requested with simply a detailed description.
