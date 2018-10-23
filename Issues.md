@@ -1,6 +1,4 @@
-NIEM is testing out the use of GitHub for tracking content-related issues during the 4.1 release development process.
-
-These issues have previously been managed on the [NIEM Configuration Control Tool (NCCT)](https://tools.niem.gov/ncct/).
+NIEM is now using GitHub to track content-related issues.  These issues have previously been managed on the [NIEM Configuration Control Tool (NCCT)](https://tools.niem.gov/ncct/).
 
 ## Kinds of issues to submit
 
@@ -22,7 +20,7 @@ Issues relating to the architecture of the model should be added to the [NDR rep
 
 You can see the full list of issues in the "Issues" tab.
 
-Issues relating to the 4.1 release will also be added to the [4.1 project board](https://github.com/NIEM/NIEM-Releases/projects/1).  This board provides an easy way to view the status of all the 4.1 issues.
+Issues relating to a release will also be added to a [project board](https://github.com/NIEM/NIEM-Releases/projects) for that release.  For example, the [4.1 project board](https://github.com/NIEM/NIEM-Releases/projects/1) provides an easy way to view the status of all the 4.1 issues.
 
 - Potential issues will appear in the first column, "Potential".
 - Issues that have been confirmed but are not yet started will appear in the "To Do" column.
