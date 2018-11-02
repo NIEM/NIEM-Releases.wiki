@@ -32,8 +32,10 @@ Additional phases (e.g., Beta 2) may be added as needed during the development p
 - [ ] Biometrics updates
 - [ ] Emergency Management updates
 - [ ] Human Services updates
+- [ ] Immigration updates
 - [ ] Justice code table updates
 - [ ] MilOps updates
+- [ ] New Census domain
 - [ ] Harmonization and issue resolutions
 
 See the [4.2 project board](https://github.com/NIEM/NIEM-Releases/projects/2) for issues relating to the 4.2 release.
