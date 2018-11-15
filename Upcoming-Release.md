@@ -33,7 +33,7 @@ Additional phases (e.g., Beta 2) may be added as needed during the development p
 - [ ] Emergency Management updates
 - [ ] Human Services updates
 - [ ] Immigration updates
-- [ ] Justice code table updates
+- [ ] Justice code table updates (new content and update related to the use of zeros and letter O's)
 - [ ] MilOps updates
 - [ ] New Statistics domain
 - [ ] Harmonization and issue resolutions
