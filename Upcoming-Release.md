@@ -2,9 +2,7 @@ This page provides information about the development of the upcoming NIEM 4.2 mi
 
 ## Current status
 
-NIEM 4.2 alpha 1 is expected to be released January 2019.  
-
-Major changes (large content submissions and major requests) should be submitted by the end of this year so that they might make it into the alpha release.
+NIEM 4.2 alpha 1 has been delayed due to the government shut down.  It is now projected to be released March 2019.  
 
 ## Minor releases
 
@@ -20,9 +18,9 @@ This schedule is subject to change.
 
 Product | Date | Description
 :------ |:---- |:-----------
-Alpha 1 | Jan 2019 | Most changes should be submitted during alpha, especially large content submissions and major new requests.  This is to ensure there is adequate time available to review and integrate the changes into the release.
-Beta 1 | Mar 2019 | Harmonize and refine the new changes introduced in the alpha.  Smaller content submissions, code table updates, and new requests may still be submitted during this time.  The beta release will be announced to the NIEM community for public review and feedback. 
-Release Candidate (RC) 1 | May 2019 | Double-check and finalize the release.  Only bug fixes are considered during this stage; other submitted requests will be queued for the following release.
+Alpha 1 | Mar 2019 | Most changes should be submitted during alpha, especially large content submissions and major new requests.  This is to ensure there is adequate time available to review and integrate the changes into the release.
+Beta 1 | Apr 2019 | Harmonize and refine the new changes introduced in the alpha.  Smaller content submissions, code table updates, and new requests may still be submitted during this time.  The beta release will be announced to the NIEM community for public review and feedback. 
+Release Candidate (RC) 1 | Jun 2019 | Double-check and finalize the release.  Only bug fixes are considered during this stage; other submitted requests will be queued for the following release.
 Release | Summer 2019 | Published release and updated tools (SSGT, Movement, and Migration Tool)
 
 Additional phases (e.g., Beta 2) may be added as needed during the development process.
