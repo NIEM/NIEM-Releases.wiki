@@ -19,7 +19,7 @@ This schedule is subject to change.
 Product | Date | Description
 :------ |:---- |:-----------
 Alpha 1 | Mar 2019 | Most changes should be submitted during alpha, especially large content submissions and major new requests.  This is to ensure there is adequate time available to review and integrate the changes into the release.
-Beta 1 | Apr 2019 | Harmonize and refine the new changes introduced in the alpha.  Smaller content submissions, code table updates, and new requests may still be submitted during this time.  The beta release will be announced to the NIEM community for public review and feedback. 
+Beta 1 | May 2019 | Harmonize and refine the new changes introduced in the alpha.  Smaller content submissions, code table updates, and new requests may still be submitted during this time.  The beta release will be announced to the NIEM community for public review and feedback. 
 Release Candidate (RC) 1 | Jun 2019 | Double-check and finalize the release.  Only bug fixes are considered during this stage; other submitted requests will be queued for the following release.
 Release | Summer 2019 | Published release and updated tools (SSGT, Movement, and Migration Tool)
 
