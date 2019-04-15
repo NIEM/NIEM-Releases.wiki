@@ -2,7 +2,7 @@ This page provides information about the development of the upcoming NIEM 4.2 mi
 
 ## Current status
 
-NIEM 4.2 alpha 1 has been delayed due to the government shut down.  It is now projected to be released March 2019.  
+NIEM 4.2 beta 1 is under development, to be released for public review in May.  
 
 ## Minor releases
 
