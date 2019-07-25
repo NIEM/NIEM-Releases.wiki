@@ -30,7 +30,6 @@ Additional phases (e.g., Beta 2) may be added as needed during the development p
 - [ ] Biometrics updates
 - [ ] Emergency Management updates
 - [ ] Justice code table updates (new content and update related to the use of zeros and letter O's)
-- [ ] New Statistics domain
 
 See the [4.2 project board](https://github.com/NIEM/NIEM-Releases/projects/2) for issues relating to the 4.2 release.
 
