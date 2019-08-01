@@ -22,11 +22,12 @@ You can see the full list of issues in the "Issues" tab.
 
 Issues relating to a release will also be added to a [project board](https://github.com/NIEM/NIEM-Releases/projects) for that release.  For example, the [4.1 project board](https://github.com/NIEM/NIEM-Releases/projects/1) provides an easy way to view the status of all the 4.1 issues.
 
-- Potential issues will appear in the first column, "Potential".
-- Issues that have been confirmed but are not yet started will appear in the "To Do" column.
-- Issues that are in progress will appear in the "In Progress" column.
-- Issues that have a finalized solution prepared will appear in the "Solution Ready" column.
-- Issues that have been integrated into the model will appear in the "Done" column.
+Project board columns, starting with the NIEM 4.2 release:
+
+- **To Do** - Newly created issues that are labeled with the project's release number.
+- **Out for Review** - Pending issues that have been sent to the NBAC, a domain, or other stakeholder for feedback or approval.
+- **In Progress** - Approved issues that are ready to be integrated into the model. 
+- **Done** - Completed issues that have been integrated to the model.
 
 ## Updates and feedback
 
