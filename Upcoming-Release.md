@@ -16,22 +16,24 @@ The NIEM architecture also remains locked in minor releases. Only additive chang
 
 This schedule is subject to change.
 
-Product | Date | Description
-:------ |:---- |:-----------
-Alpha 1 | Mar 2019 | Most changes should be submitted during alpha, especially large content submissions and major new requests.  This is to ensure there is adequate time available to review and integrate the changes into the release.
-Beta 1 | Aug 2019 | Harmonize and refine the new changes introduced in the alpha.  Smaller content submissions, code table updates, and new requests may still be submitted during this time.  The beta release will be announced to the NIEM community for public review and feedback. 
-Release Candidate (RC) 1 | Sep 2019 | Double-check and finalize the release.  Only bug fixes are considered during this stage; other submitted requests will be queued for the following release.
-Release | Oct 2019 | Published release and updated tools (SSGT, Movement, and Migration Tool)
+Product | Date | Issues | Description
+:------ |:---- |:------ |:-----------
+Alpha 1 | Mar 2019 | [Alpha issues](https://github.com/NIEM/NIEM-Releases/milestone/3?closed=1) | Most changes should be submitted during alpha, especially large content submissions and major new requests.  This is to ensure there is adequate time available to review and integrate the changes into the release.
+Beta 1 | Aug 2019 | [Beta issues](https://github.com/NIEM/NIEM-Releases/milestone/4?closed=1) | Harmonize and refine the new changes introduced in the alpha.  Smaller content submissions, code table updates, and new requests may still be submitted during this time.  The beta release will be announced to the NIEM community for public review and feedback. 
+Release Candidate (RC) 1 | Sep 2019 | [RC issues](https://github.com/NIEM/NIEM-Releases/milestone/5) | Double-check and finalize the release.  Only bug fixes are considered during this stage; other submitted requests will be queued for the following release.
+Release | Oct 2019 | | Published release and updated tools (SSGT, Movement, and Migration Tool)
 
 Additional phases (e.g., Beta 2) may be added as needed during the development process.
 
-## Expected 4.2 changes
+## Major 4.2 changes
 
-- [ ] Biometrics updates
-- [ ] Emergency Management updates
-- [ ] Justice code table updates (new content and update related to the use of zeros and letter O's)
+- Biometrics updates
+- Emergency Management updates
+- Justice updates
+- FBI code table harmonization and updates
+- Core-dependent code table updates in Core Supplement 4.0.2
 
-See the [4.2 project board](https://github.com/NIEM/NIEM-Releases/projects/2) for issues relating to the 4.2 release.
+See the [4.2 project board](https://github.com/NIEM/NIEM-Releases/projects/2) for issues addressed in the 4.2 release.
 
 ## Content submissions
 
