@@ -13,10 +13,13 @@ This page outlines the tools and products that must be updated and other activit
 - Update [Movement](https://beta.movement.niem.gov/#/) to replace the release _(Lead Developer)_
 - Update the [Migration Tool](https://tools.niem.gov/niemtools/home.iepd) to add new mappings between the previous NIEM release and the new release _(Lead Developer)_ 
 
-### Update Websites
+### Post Release
 
 - Post release to <https://reference.niem.gov/niem> _(Lead Developer)_
 - Post release to <https://github.com/NIEM/NIEM-Releases> _(Lead Developer)_
+
+### Update Websites
+
 - Update [niem.github.io](https://niem.github.io) _(Lead Developer)_
   - Add / update the release announcement banner on the [home page](https://niem.github.io)
   - Update the [NIEM Releases](https://niem.github.io/niem-releases) page
