@@ -1,5 +1,11 @@
 This page outlines the tools and products that must be updated and other activities that occur when a NIEM release is published.
 
+Contents:
+
+- [NIEM Minor Release](#niem-minor-release)
+- [NIEM Major Release](#niem-major-release)
+- [New domain published in a release](#new-domain-published-in-a-release)
+
 ## NIEM Minor Release
 
 ### Update Content
