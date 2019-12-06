@@ -26,13 +26,17 @@ Contents:
 
 ### Update Websites
 
-- Update [niem.github.io](https://niem.github.io) _(Lead Developer)_
-  - Add / update the release announcement banner on the [home page](https://niem.github.io)
-  - Update the [NIEM Releases](https://niem.github.io/niem-releases) page
-- Update [niem.gov](https://niem.gov) _(NIEM Management Office)_
-  - Update the [Home page](https://www.niem.gov/) current release card on niem.gov
-  - Update the [History](https://www.niem.gov/about-niem/history) page on niem.gov
-  - Update the [Release timeline diagram](https://www.niem.gov/about-niem/niem-model) on niem.gov (Model Management section)
+Update [niem.github.io](https://niem.github.io) _(Lead Developer)_
+
+- Add / update the release announcement banner on the [home page](https://niem.github.io)
+- Update the [NIEM Releases](https://niem.github.io/niem-releases) page
+- Update the [Release timeline diagram](https://niem.github.io/reference/artifacts/releases/core-supplement/) under Reference / Artifacts / Releases / Core-Supplement
+
+Update [niem.gov](https://niem.gov) _(NIEM Management Office)_
+
+- Update the [Home page](https://www.niem.gov/) current release card on niem.gov
+- Update the [History](https://www.niem.gov/about-niem/history) page on niem.gov
+- Update the [Release timeline diagram](https://www.niem.gov/about-niem/niem-model) on niem.gov (Model Management section)
 
 ---
 
@@ -62,9 +66,10 @@ Update the items listed above for a minor release, plus:
 
 ### Update Websites
 
-- Update [niem.github.io](https://niem.github.io) _(Lead Developer)_
-  - Update syntax information and examples in the Reference section
-  - Update IEPD examples in the Training section
+Update [niem.github.io](https://niem.github.io) _(Lead Developer)_
+
+- Update syntax information and examples in the Reference section
+- Update IEPD examples in the Training section
 
 ### Other
 
@@ -76,10 +81,11 @@ Update the items listed above for a minor release, plus:
 
 ### Update Websites
 
-- Update [niem.gov](https://niem.gov) _(NIEM Management Office)_
-  - Update the [NIEM flower petal diagram](https://www.niem.gov/about-niem) (image of Core + domains)
-  - Create new domain word cloud diagram for the domain's community page on niem.gov _(Lead Developer)_
-    - See an [example](https://www.niem.gov/communities/human-services) on the Human Services page under the "Explore HS model content" heading
-  - Add domain to [Communities](https://www.niem.gov/communities)
-    - Add new card on the landing page 
-    - Add new domain page
+Update [niem.gov](https://niem.gov) _(NIEM Management Office)_
+
+- Update the [NIEM flower petal diagram](https://www.niem.gov/about-niem) (image of Core + domains)
+- Create new domain word cloud diagram for the domain's community page on niem.gov _(Lead Developer)_
+  - See an [example](https://www.niem.gov/communities/human-services) on the Human Services page under the "Explore HS model content" heading
+- Add domain to [Communities](https://www.niem.gov/communities)
+  - Add new card on the landing page 
+  - Add new domain page
