@@ -1,6 +1,4 @@
 
-# Update information for Core-related code tables
-
 The following is a list of code tables that are maintained by the NIEM Business Architecture Committee (NBAC).  There are additional code tables that are managed and/or maintained by domains and are not included below.
 
 - [Canada Post](#canada-post)
