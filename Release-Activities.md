@@ -37,6 +37,7 @@ Update [niem.gov](https://niem.gov) _(NIEM Management Office)_
 - Update the [Home page](https://www.niem.gov/) current release card on niem.gov
 - Update the [History](https://www.niem.gov/about-niem/history) page on niem.gov
 - Update the [Release timeline diagram](https://www.niem.gov/about-niem/niem-model) on niem.gov (Model Management section)
+- Update the [Tools Catalog](https://www.niem.gov/tools-catalog) with the latest supported release versions
 
 ---
 
