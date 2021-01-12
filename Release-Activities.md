@@ -18,6 +18,7 @@ Contents:
 - Update the [Schema Subset Generation Tool (SSGT)](https://tools.niem.gov/niemtools/home.iepd) to add the new release _(Lead Developer)_
 - Update [Movement](https://beta.movement.niem.gov/#/) to replace the release _(Lead Developer)_
 - Update the [Migration Tool](https://tools.niem.gov/niemtools/home.iepd) to add new mappings between the previous NIEM release and the new release _(Lead Developer)_ 
+- Contact the WMA Portal team to update the list of available NIEM releases _(Lead Developer)_
 
 ### Post Release
 
@@ -90,3 +91,5 @@ Update [niem.gov](https://niem.gov) _(NIEM Management Office)_
 - Add domain to [Communities](https://www.niem.gov/communities)
   - Add new card on the landing page 
   - Add new domain page
+
+Contact the WMA Portal team to update the list of available NIEM domains _(Lead Developer)_
