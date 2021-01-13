@@ -40,6 +40,13 @@ Update [niem.gov](https://niem.gov) _(NIEM Management Office)_
 - Update the [Release timeline diagram](https://www.niem.gov/about-niem/niem-model) on niem.gov (Model Management section)
 - Update the [Tools Catalog](https://www.niem.gov/tools-catalog) with the latest supported release versions
 
+Update [Wikipedia](https://en.wikipedia.org/wiki/National_Information_Exchange_Model) _(NIEM Management Office)_
+
+- Update the Status section
+- Update the Release history section
+
+
+
 ---
 
 ## NIEM Major Release
