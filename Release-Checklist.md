@@ -78,8 +78,10 @@ Update the items listed above for a minor release, plus:
 
 Update [niem.github.io](https://niem.github.io) _(Lead Developer)_
 
-- Update syntax information and examples in the Reference section
 - Update IEPD examples in the Training section
+- Update syntax information and examples in the Reference / Concepts section
+- Update Oxygen snippets in the Reference / Tools section
+- Update links and rules in the Reference / Specifications section
 
 ### Other
 
