@@ -9,6 +9,6 @@ This repository contains the releases of the National Information Exchange Model
 
 - [[Git Tips|git-tips]] - Tips and tricks for using git on the command line with a cloned copy of the NIEM-Releases repo.
 
-- [[Release Activities|release-activities]] - Outline of the tools and products that must be updated when a NIEM release is published.
+- [[Release Checklist|release-checklist]] - Outline of the tools and products that must be updated when a NIEM release is published.
 
 - [[Code Updates|code-updates]] - Source information needed to find and update Core-related code tables
