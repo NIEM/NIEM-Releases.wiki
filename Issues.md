@@ -1,33 +1,32 @@
-NIEM is now using GitHub to track content-related issues.  These issues have previously been managed on the [NIEM Configuration Control Tool (NCCT)](https://tools.niem.gov/ncct/).
+NIEM is now using GitHub to track content-related issues.  These issues were previously managed via the [NIEM Configuration Control Tool (NCCT)](https://tools.niem.gov/ncct/).
 
 ## Kinds of issues to submit
 
 Use this issue tracker for issues relating to the content of a release or issues with one of the release package artifacts.
 
-Issues relating to the architecture of the model should be added to the [NDR repo](https://github.com/NIEM/NIEM-NDR).
+Issues relating to the architecture of the model or NDR rules should be added to the [NDR repo](https://github.com/NIEM/NIEM-NDR).
 
 ## Submitting new issues
 
+> Note:  A [GitHub account](https://github.com/join) is required to submit issues and post comments.  Please make sure you are logged in.
+
 - Click on the "Issues" tab ([or click here](https://github.com/NIEM/NIEM-Releases/issues)).
 - Click the green "New Issue" button.
-- Add a title.
-  - It is helpful to include the affected namespace and/or component name when possible.
-- Add the text of the message.
-  - GitHub supports [Markdown](https://guides.github.com/features/mastering-markdown/) styling.  
-- You can preview your message before submitting to ensure it is formatted correctly.
+- Add a title.  Include the namespace prefix or name and the component name if applicable.
+- Add the text of the message, describing the issue.
 
 ## Viewing issues
 
 You can see the full list of issues in the "Issues" tab.
 
-Issues relating to a release will also be added to a [project board](https://github.com/NIEM/NIEM-Releases/projects) for that release.  For example, the [4.1 project board](https://github.com/NIEM/NIEM-Releases/projects/1) provides an easy way to view the status of all the 4.1 issues.
+Issues relating to a release will also be added to a [project board](https://github.com/NIEM/NIEM-Releases/projects) for that release.  For example, the [5.0 project board](https://github.com/NIEM/NIEM-Releases/projects/3) provides an easy way to view the status of all the 5.0 issues.
 
-Project board columns, starting with the NIEM 4.2 release:
+Columns in the project boards will include:
 
 - **To Do** - Newly created issues that are labeled with the project's release number.
-- **Out for Review** - Pending issues that have been sent to the NBAC, a domain, or other stakeholder for feedback or approval.
-- **In Progress** - Approved issues that are ready to be integrated into the model. 
-- **Done** - Completed issues that have been integrated to the model.
+- **Pending Review** - Issues that have been sent to the NBAC, a domain, or another stakeholder for feedback or approval.
+- **Approved** - Issues that have been approved and are ready to be integrated into the model. 
+- **Done** - Completed issues that have been integrated to the model, or issues that have been closed out for another reason.
 
 ## Updates and feedback
 
@@ -35,5 +34,6 @@ The project board and settings may be adjusted as we go along to make the workfl
 
 ## More info
 
-- Issue titles and comments can be edited after submission.  The original text will still be available as history.
+- Issue titles, descriptions, and comments can be edited after submission.  The original text will still be available as history.
+- GitHub supports [Markdown](https://guides.github.com/features/mastering-markdown/) styling in issues.  
 - See [GitHub's Guide to issues](https://guides.github.com/features/issues/) for more features.
