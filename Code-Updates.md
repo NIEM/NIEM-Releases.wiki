@@ -104,11 +104,11 @@ Note: The publish date in the spreadsheet may be more recent than the release da
 https://iso639-3.sil.org/
 
 - From the top menu bar, hover over "Code Tables" drop-down
-- Click on "Download Tables"
+- Click on "Download Tables" in the footer
 - Go to the "Complete Set of Tables" section
 - Download the UTF-8 version
 
-Note: The release date is in the download filename.
+Notes: The release date is in the download filename.
 
 ## OCCS facility codes
 
