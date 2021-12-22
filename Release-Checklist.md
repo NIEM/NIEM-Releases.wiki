@@ -22,7 +22,8 @@ Contents:
 
 ### Post Release
 
-- Post release to <https://reference.niem.gov/niem> _(Lead Developer)_
+- Post release to <https://release.niem.gov/niem> _(Lead Developer)_
+  - Add release-specific redirects to target namespace URLs resolve to schemas
 - Post release to <https://github.com/NIEM/NIEM-Releases> _(Lead Developer)_
 
 ### Update Websites
@@ -32,6 +33,7 @@ Update [niem.github.io](https://niem.github.io) _(Lead Developer)_
 - Add / update the release announcement banner on the [home page](https://niem.github.io)
 - Update the [NIEM Releases](https://niem.github.io/niem-releases) page
 - Update the [Release timeline diagram](https://niem.github.io/reference/artifacts/releases/core-supplement/) under Reference / Artifacts / Releases / Core-Supplement
+- Update niem.github.io/model
 
 Update [niem.gov](https://niem.gov) _(NIEM Management Office)_
 
