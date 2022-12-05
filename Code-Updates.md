@@ -110,6 +110,16 @@ https://iso639-3.sil.org/
 
 Notes: The release date is in the download filename.
 
+## ISO 639-5 language family codes
+
+The Library of Congress
+Network Development and MARC Standards Office
+
+https://www.loc.gov/standards/iso639-5/index.html
+
+- Click on the "ISO 639-5 Code List" link on the right
+- Note: From the ISO 639-5 home page, click on the "ISO 639-5 Change Notice" link on the right to see if changes have been made since the last update.
+
 ## OCCS facility codes
 
 Founded in 1948, CSI is a national association of almost 7,000 experts in building construction and the materials used therein.
